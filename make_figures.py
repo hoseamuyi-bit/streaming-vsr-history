@@ -118,7 +118,7 @@ def residual():
         arrow(ax, (start, .45), (end, .45))
     arrow(ax, (.455, .712), (.286, .712), color=BLUE, curve=.48)
     ax.text(.371, .93, "Native state update", ha="center", color=BLUE, fontsize=9.5)
-    arrow(ax, (.11, .229), (.65, .226), color=TEAL, dashed=True, curve=.23)
+    arrow(ax, (.11, .229), (.65, .226), color=TEAL, dashed=True, curve=.045)
 
     ax = fig.add_subplot(grid[1, 0])
     panel(ax, "b", "Coarse-history penalty on Mixkit")
